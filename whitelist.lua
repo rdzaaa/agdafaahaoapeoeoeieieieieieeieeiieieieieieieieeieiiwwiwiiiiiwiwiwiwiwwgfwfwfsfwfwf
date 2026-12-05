@@ -3,5 +3,6 @@ return {
     ["bareta20118"] = true,
     ["14merisilu"] = true,
     ["THE_XxK1NGXx"] = true,
-    ["7xStixy77"] = true
+    ["7xStixy77"] = true,
+    ["MatiasGamer_RX115"] = true
 }
